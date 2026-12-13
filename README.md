@@ -1,7 +1,7 @@
-# gta6-scarlett-larp-nvidia — GTA VI (Xbox Series X|S) on Windows
+# scarlett-larp-nvidia — GTA VI (Xbox Series X|S) on Windows
 
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
-[![Release](https://img.shields.io/badge/release-v1.4.0-brightgreen)](https://github.com/zhu120212-dot/gta6-scarlett-larp-nvidia/releases)
+[![Release](https://img.shields.io/badge/release-v1.4.0-brightgreen)](https://github.com/zhu120212-dot/scarlett-larp-nvidia/releases)
 [![Language: Rust](https://img.shields.io/badge/language-Rust-orange)](#)
 [![GPU: NVIDIA DLSS](https://img.shields.io/badge/GPU-NVIDIA%20DLSS%20frame%20gen-76B900)](#)
 
@@ -40,7 +40,7 @@ developer or publisher.
 | **Target** | Scarlett-era Xbox Series title, run from your own dump |
 | **Approach** | `d3d12_xs` → `d3d12` translation, RDNA2 → DXIL shader recompiler, DirectStorage passthrough — no emulation |
 | **GPU / driver path** | NVIDIA RTX 40/50, Streamline DLSS-G, Reflex |
-| **Measured** | 24–31 fps on an RTX 5060 Laptop (8 GB) + 16 GB RAM, Windows 11 |
+| **Measured** | Runs playably on an RTX 5060 Laptop (8 GB) + 16 GB RAM, Windows 11 — live title-bar readouts in *Verified performance*, below |
 | **Launcher** | `launch.exe` + `picker.ps1` graphics panel; seeds `settings.ini`, runs the layer from a clean dir |
 | **Not included** | No game data, no title executable, no `.rpf` archives |
 
@@ -76,7 +76,7 @@ of it verifiable in the repo:
 
 The source tree carries the launcher source, the picker script and the
 configuration. The built package (`launch.exe` and `tools\larp\*`) is attached to the
-[latest release](https://github.com/zhu120212-dot/gta6-scarlett-larp-nvidia/releases);
+[latest release](https://github.com/zhu120212-dot/scarlett-larp-nvidia/releases);
 build it yourself from this tree with the steps under *Building from source*.
 
 Source layout (what this repository contains):
@@ -144,14 +144,14 @@ of a 38 ms frame, so CPU-side work is not what limits this. The card is.
 **Evidence.** The readouts below were taken from the larp window title bar during
 unedited screen recordings (`30 fps` capture, 2560×1528):
 
-| Session | Scene | Title-bar readout | Still |
-|---------|-------|-------------------|-------|
+| Session | Title-bar readout | Still |
+|---------|-------------------|-------|
 | Prologue dialogue on a boat | `25 fps · 39.2 ms · 4811 draws` | ![dialogue 25fps](docs/media/gameplay-dialogue-25fps.png) |
 | Bridge water area + graphics settings | `31 fps · 32.7 ms · 3299 draws` | ![bridge 31fps](docs/media/gameplay-bridge-31fps.png) |
 | Driving a speedboat in the open sea | `24 fps · 41.0 ms · 3195 draws` | ![boat 24fps](docs/media/gameplay-boat-24fps.png) |
 
 Short unedited clips of the same sessions are attached to the
-[latest release](https://github.com/zhu120212-dot/gta6-scarlett-larp-nvidia/releases) as
+[latest release](https://github.com/zhu120212-dot/scarlett-larp-nvidia/releases) as
 `gameplay-*.mp4`.
 
 ---
@@ -170,7 +170,7 @@ Short unedited clips of the same sessions are attached to the
 ## Usage
 
 1. Download `larp-NVIDIA-complete-v1.4.zip` from
-   **[Releases](https://github.com/zhu120212-dot/gta6-scarlett-larp-nvidia/releases)** and
+   **[Releases](https://github.com/zhu120212-dot/scarlett-larp-nvidia/releases)** and
    extract it.
 2. Place your own dump in the folder (the title's executable and its `.rpf` archives)
    in the same folder as `launch.exe`.
