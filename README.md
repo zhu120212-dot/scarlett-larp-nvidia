@@ -1,4 +1,4 @@
-# scarlett-larp-nvidia — GTA VI (Xbox Series X|S) on Windows
+# scarlett-larp-nvidia — Xbox Series X|S (Scarlett / GDK) compatibility layer for Windows
 
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
 [![Release](https://img.shields.io/badge/release-v1.4.0-brightgreen)](https://github.com/zhu120212-dot/scarlett-larp-nvidia/releases)
@@ -126,7 +126,8 @@ source always match.
 
 Measured on a retail laptop with the game running in the open world. Frame
 time / draw counts are read **live from the larp window title bar** during
-recording — no estimation, no post-processing.
+recording — no estimation, no post-processing. The title used for every
+readout below is the Scarlett build of **GTA VI**, from a retail disc dump.
 
 | Metric | Value |
 |--------|-------|
